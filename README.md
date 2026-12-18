@@ -2,6 +2,10 @@
 
 BriefReady turns unstructured client requests (pasted text, PDFs, and DOCX files) into editable, evidence-grounded project briefs across three stages: intake, evidence verification, and team alignment.
 
+<p align="center">
+  <img src="docs/images/briefready-poster.png" alt="BriefReady: client requests into verified, team-ready project briefs" width="700">
+</p>
+
 ## Overview & Features
 
 - **Authentication & Workspaces**: Email/password registration and login with PBKDF2-SHA256 password hashing and signed HS256 bearer tokens (`7`-day expiry). A personal workspace is created at signup, and users can create, discover, and join team workspaces. An optional Google OAuth endpoint (`/auth/google`) is ready when `GOOGLE_CLIENT_ID` is configured.
